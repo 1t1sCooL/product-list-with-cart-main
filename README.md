@@ -41,7 +41,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Vercel](https://product-list-with-cart-main.vercel.app/)
+- Solution URL: [Vercel](https://product-list-with-cart-main-beta-two.vercel.app/)
 - Live Site URL: [mmalabugin.ru/ProductListWithCart](https://mmalabugin.ru/ProductListWithCart/)
 
 ## My process
