@@ -1,0 +1,36 @@
+.cart-line-info {
+  min-inline-size: 0;
+}
+
+.cart-line-info__name {
+  overflow: hidden;
+  color: var(--color-rose-900);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.1875rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.cart-line-info__meta {
+  display: flex;
+  gap: 0.5rem;
+  margin-block-start: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.1875rem;
+}
+
+.cart-line-info__quantity {
+  margin-inline-end: 0.5rem;
+  color: var(--color-red);
+  font-weight: 600;
+}
+
+.cart-line-info__unit-price {
+  color: var(--color-rose-500);
+}
+
+.cart-line-info__total {
+  color: var(--color-rose-500);
+  font-weight: 600;
+}

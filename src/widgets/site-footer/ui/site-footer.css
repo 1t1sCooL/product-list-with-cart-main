@@ -1,0 +1,24 @@
+.site-footer {
+  margin-block-start: auto;
+  padding: 1rem 1.5rem 1.5rem;
+  color: var(--color-rose-500);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.site-footer a {
+  color: var(--color-red);
+  font-weight: 600;
+  text-underline-offset: 0.15em;
+}
+
+.site-footer a:hover {
+  color: var(--color-red-dark);
+}
+
+.site-footer a:focus-visible {
+  outline: 0.125rem solid var(--color-rose-900);
+  outline-offset: 0.125rem;
+  border-radius: 0.125rem;
+}

@@ -1,0 +1,75 @@
+.add-to-cart-button,
+.quantity-stepper {
+  display: flex;
+  align-items: center;
+  inline-size: 10rem;
+  block-size: 2.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.add-to-cart-button {
+  justify-content: center;
+  gap: 0.5rem;
+  border: 0.0625rem solid var(--color-rose-400);
+  background-color: var(--color-white);
+  color: var(--color-rose-900);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.add-to-cart-button__icon {
+  color: var(--color-red);
+}
+
+.add-to-cart-button:hover {
+  border-color: var(--color-red);
+  color: var(--color-red);
+}
+
+.add-to-cart-button:focus-visible,
+.quantity-stepper__button:focus-visible {
+  outline: 0.125rem solid var(--color-rose-900);
+  outline-offset: 0.125rem;
+}
+
+.quantity-stepper {
+  justify-content: space-between;
+  padding-inline: 0.75rem;
+  background-color: var(--color-red);
+  color: var(--color-white);
+}
+
+.quantity-stepper__button {
+  display: grid;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  padding: 0;
+  border: 0.0625rem solid var(--color-white);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-white);
+  cursor: pointer;
+}
+
+.quantity-stepper__button:hover {
+  background-color: var(--color-white);
+  color: var(--color-red);
+}
+
+.quantity-stepper__value {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .add-to-cart-button,
+  .quantity-stepper__button {
+    transition:
+      border-color 0.15s ease,
+      background-color 0.15s ease,
+      color 0.15s ease;
+  }
+}

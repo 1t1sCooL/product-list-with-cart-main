@@ -1,0 +1,29 @@
+.primary-button {
+  display: block;
+  inline-size: 100%;
+  padding: 1rem 1.5rem;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--color-red);
+  color: var(--color-white);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3125rem;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background-color: var(--color-red-dark);
+}
+
+.primary-button:focus-visible {
+  outline: 0.125rem solid var(--color-rose-900);
+  outline-offset: 0.1875rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .primary-button {
+    transition: background-color 0.15s ease;
+  }
+}

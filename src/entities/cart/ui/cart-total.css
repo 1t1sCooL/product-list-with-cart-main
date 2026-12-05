@@ -1,0 +1,18 @@
+.cart-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-rose-900);
+}
+
+.cart-total__label {
+  font-size: 0.875rem;
+  line-height: 1.3125rem;
+}
+
+.cart-total__amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 2rem;
+}

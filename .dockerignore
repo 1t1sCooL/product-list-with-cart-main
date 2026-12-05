@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+.git
+.vercel
+design
+preview.jpg
+screenshot-*.webp
+README.md
+style-guide.md
+coverage
+*.log
+*.tsbuildinfo
+.eslintcache

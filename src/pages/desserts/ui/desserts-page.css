@@ -1,0 +1,36 @@
+.desserts-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24rem;
+  align-items: start;
+  gap: 2rem;
+  inline-size: 100%;
+  max-inline-size: 79rem;
+  margin-inline: auto;
+  padding: 5.5rem 1.5rem;
+}
+
+.desserts-page__title {
+  margin-block-end: 2rem;
+  color: var(--color-rose-900);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 3rem;
+}
+
+.desserts-page__title:focus {
+  outline: none;
+}
+
+@media (max-width: 70em) {
+  .desserts-page {
+    grid-template-columns: minmax(0, 1fr);
+    max-inline-size: 48rem;
+    padding: 2.5rem;
+  }
+}
+
+@media (max-width: 40em) {
+  .desserts-page {
+    padding: 1.5rem;
+  }
+}
