@@ -14,7 +14,7 @@ export const serverRuntime = (): UserConfig => ({
 });
 
 export default defineConfig(({ isSsrBuild }) => ({
-  // base: '/ProductListWithCart/',
+  base: '/ProductListWithCart/',
   ...(isSsrBuild ? serverRuntime() : { oxc: { jsx: { runtime: 'automatic', importSource: CLIENT_JSX } } }),
   build: {
     assetsInlineLimit: 0,
